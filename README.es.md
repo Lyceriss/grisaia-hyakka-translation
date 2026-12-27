@@ -2,14 +2,30 @@
 
 [English](README.md) · **Español**
 
-Traducción **no oficial**, hecha por aficionados, del juego de Android *Grisaia: Shuuketsu no Hyakka* (グリザイア 集結の百果). Sin PC y sin root.
+*Grisaia: Shuuketsu no Hyakka* (グリザイア 集結の百果) es un juego de Android que solo está en japonés. Este proyecto lo traduce: una pequeña app descarga la traducción y la pone en el juego que tienes instalado en el móvil. Sin PC y sin root.
+
+> **Es un proyecto no oficial, hecho por aficionados.** No lo hace, aprueba ni apoya CLYRE ni nadie más que haga el juego o tenga sus derechos. Por favor, no les pidas ayuda con esto.
+>
+> **Este repositorio no contiene archivos completos del juego.** Necesitas el juego original, instalado desde su tienda. Por favor, no compartas los archivos del juego ni los que esta app crea en tu móvil.
 
 ### [⬇ Descargar la app](https://github.com/Lyceriss/grisaia-hyakka-translation/releases/latest)
 
 | Idioma | Estado |
 |---|---|
 | Español de España | Disponible |
-| Inglés | Próximamente |
+| Inglés | Disponible |
+
+## Qué está traducido
+
+Los menús, las escenas de la historia, los personajes, las habilidades, los objetos, las misiones, los tutoriales y el texto dibujado en las imágenes: botones, títulos, sellos, carteles y onomatopeyas de los ataques. Se conservan los nombres de los personajes y los honoríficos (-san, -chan, senpai).
+
+Algunas cosas siguen en japonés porque el servidor del juego las envía cada vez:
+
+- los avisos y las noticias, la Ayuda y los textos legales;
+- algunos nombres durante los combates, algunas etiquetas de la tienda y los mensajes automáticos del escuadrón;
+- todo lo que escriben otros jugadores.
+
+Los nombres de las técnicas definitivas también siguen en japonés, porque forman parte de los vídeos. La versión en inglés es nueva y puede que algún texto no quepa en su recuadro: si lo ves, [avísame](#problemas-o-errores).
 
 ## Qué necesitas
 
@@ -84,16 +100,37 @@ No publiques los datos de tu cuenta del juego.
 
 Pulsa **Volver al japonés** en la app **antes de desinstalarla**. El juego descargará otra vez sus archivos originales (unos 230 MB). Tu cuenta y tu progreso no se tocan.
 
-## Antes de usarla
+## Cómo funciona
 
-- Cambia los archivos que el juego tiene descargados, y eso **puede ir contra sus normas**, que prevén sanciones de hasta la expulsión de la cuenta. Úsala bajo tu responsabilidad.
-- No modifica la app del juego y no da ninguna ventaja: solo cambia textos e imágenes.
-- La app enciende la depuración inalámbrica mientras trabaja y después la apaga. No envía ningún dato tuyo.
-- Aquí no hay archivos del juego: solo las diferencias, que no sirven sin el juego original.
-- Los avisos y las noticias siguen en japonés.
+El juego descarga sus textos e imágenes en el móvil. La traducción solo cambia esos archivos descargados:
 
----
+1. La app lee de este repositorio la lista de cambios y la compara con los archivos de tu móvil.
+2. Descarga **solo las diferencias** entre cada archivo original y su versión traducida.
+3. Las aplica sobre **tu propia copia** de los archivos. Antes comprueba cada original: si no es el esperado, por ejemplo tras una actualización del juego, lo deja en japonés.
+4. Actualiza la lista de archivos del juego, para que acepte los nuevos tamaños, y abre el juego.
 
-Los derechos del juego son de sus titulares; este proyecto no tiene relación con ellos.
+Los archivos del juego están cifrados. La app encuentra las claves en el juego que tienes instalado; no están ni en la app ni en este repositorio.
 
-[Código de la app](app/) · [Licencias de terceros](app/LICENCIAS.md)
+Android no deja que una app cambie los archivos de otra. Por eso la configuración usa la **depuración inalámbrica**, una función de Android para desarrolladores: la app se conecta a tu propio móvil, sin root.
+
+**Lo que no hace:**
+
+- No modifica ni sustituye la app del juego, ni se salta su licencia de la tienda.
+- No cambia las reglas, los combates, las compras ni tu progreso, y no da ninguna ventaja.
+- No te pide tu cuenta del juego.
+
+## Aspectos legales y seguridad
+
+- **Riesgo para tu cuenta:** cambiar los archivos descargados del juego **puede ir contra sus normas**, que prevén sanciones de hasta la expulsión de la cuenta. Úsala bajo tu responsabilidad.
+- **Qué hay en este repositorio:** el código de la app, los textos traducidos y las diferencias de cada archivo. Las diferencias incluyen las partes redibujadas de las imágenes traducidas y necesitan los archivos originales para funcionar.
+- **Situación legal:** una traducción de aficionados se basa en una obra ajena, y las normas cambian según el país. Este proyecto es gratuito y sin ánimo de lucro. Si tienes derechos sobre el juego y algo te preocupa, [abre un issue](https://github.com/Lyceriss/grisaia-hyakka-translation/issues).
+- **Privacidad:** la app solo se conecta a GitHub, para la traducción, y al servidor público de archivos del juego, para ver si hay cambios y descargar archivos originales. No lleva anuncios ni seguimiento y no recoge tus datos.
+- **Depuración inalámbrica:** la app la enciende mientras trabaja y después la apaga.
+
+## Licencia
+
+El código escrito para este proyecto tiene [licencia MIT](LICENSE). Las bibliotecas que usa conservan las suyas: mira las [licencias de terceros](app/LICENCIAS.md).
+
+La licencia MIT **no cubre el juego ni el contenido de la traducción**. *Grisaia: Shuuketsu no Hyakka*, su nombre, sus personajes, sus textos y sus imágenes son de sus titulares, y los textos e imágenes traducidos se basan en ellos.
+
+[Código de la app](app/)

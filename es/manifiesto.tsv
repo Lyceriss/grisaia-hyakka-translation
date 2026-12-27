@@ -1,4 +1,4 @@
-V	1	es	2026.12.27.1311	1.0.0
+V	1	es	2026.12.27.1538	1.0.0
 L	A_c8cbce02778cfd6b.bin	543460	c8cbce02778cfd6b9453bd66a7d63a36
 I	A	localization-string-tables-japanese(ja)_assets_all.bundle	A_c8cbce02778cfd6b.bin	0	43096	c073752511f2	524982604	45418	ec6b9ad98033942a15ad1869353ff5b0	-
 I	A	assets_rollgrowengine_project_runtime_assetbundles_local_assets_all.bundle	A_c8cbce02778cfd6b.bin	43096	500364	f2fdd2b609c1	1617680347	3134912	95bc0a0ca9c289d381c8ee5ed68c4d3b	-
@@ -530,26 +530,28 @@ I	W	asset_browser/gacha/large_banner/bnr_gacha_large_7.png	W6_85f9bdaea6d7ce7c.b
 I	W	asset_browser/gacha/rush_image/37/txt_gacha_rush_topon.png	W6_85f9bdaea6d7ce7c.bin	237736	38000	6bef0160f44b	1798038584	85024	1828967eaa8f30450db97027ede06917	asset_browser/gacha/rush_image/37/txt_gacha_rush_topon.png
 I	W	asset_browser/gacha/rush_image/42/txt_gacha_rush_result.png	W6_85f9bdaea6d7ce7c.bin	275736	38000	6bef0160f44b	1798038579	85024	1828967eaa8f30450db97027ede06917	asset_browser/gacha/rush_image/42/txt_gacha_rush_result.png
 I	W	asset_browser/gacha/rush_image/43/txt_gacha_rush_topon.png	W6_85f9bdaea6d7ce7c.bin	313736	38000	6bef0160f44b	1798038581	85024	1828967eaa8f30450db97027ede06917	asset_browser/gacha/rush_image/43/txt_gacha_rush_topon.png
-L	W7_1d17e5edc6fff539.bin	754388	1d17e5edc6fff539aa4b62e6e8413aea
-I	W	asset_browser/gacha/rush_image/34/img_gacha_rush.png	W7_1d17e5edc6fff539.bin	0	394272	85df073e0ffe	1798038578	363856	ad04ebd88616510a232bc9143817d1bf	asset_browser/gacha/rush_image/34/img_gacha_rush.png
-I	W	asset_browser/gacha/small_banner/bnr_gacha_small_5.png	W7_1d17e5edc6fff539.bin	394272	51228	89878af9bd46	1796187958	40228	bb186b51d3c5111eb237679cfcb1767b	asset_browser/gacha/small_banner/bnr_gacha_small_5.png
-I	W	asset_browser/gacha/small_banner/bnr_gacha_small_59.png	W7_1d17e5edc6fff539.bin	445500	62044	bad6b6b9ba10	1797931822	47310	beea442021afada4c3b55140e1b4bc73	asset_browser/gacha/small_banner/bnr_gacha_small_59.png
-I	W	asset_browser/gacha/ticket_banner/gacha_ticket_banner_10.png	W7_1d17e5edc6fff539.bin	507544	12940	c4dce87d37ba	1796264172	9943	c156b21029a834737bb61e99306ca39d	asset_browser/gacha/ticket_banner/gacha_ticket_banner_10.png
-I	W	asset_browser/gacha/ticket_banner/gacha_ticket_banner_11.png	W7_1d17e5edc6fff539.bin	520484	12976	9dab12d9f948	1796264172	10111	35bd9a31f31a000676483a3362215a40	asset_browser/gacha/ticket_banner/gacha_ticket_banner_11.png
-I	W	asset_browser/news/banner_home/2026/12/bnr_home_cp_1_20261224.png	W7_1d17e5edc6fff539.bin	533460	65356	3aa7254fc116	1798034423	36353	9240505508aaa3469eae732e171a20e2	asset_browser/news/banner_home/2026/12/bnr_home_cp_1_20261224.png
-I	W	asset_browser/shop/packBanner/bnr_shop_pack_107.png	W7_1d17e5edc6fff539.bin	598816	137748	60b9dc3a1fef	1798038576	105275	d4f4f1d0abee7f69e826da55b60a1ba3	asset_browser/shop/packBanner/bnr_shop_pack_107.png
-I	W	asset_browser/shop/storeBanner/bnr_shop_exchange_10.png	W7_1d17e5edc6fff539.bin	736564	17824	2ebcf7eb8aed	1798038575	15162	caa09e81c9bbec1a64fb6c84f184d4ba	asset_browser/shop/storeBanner/bnr_shop_exchange_10.png
-L	W8_7dc6fd787f9c66b6.bin	2776040	7dc6fd787f9c66b67c167a0b8f2f3c3b
-I	W	asset_browser/gacha/large_banner/bnr_gacha_large_55.png	W8_7dc6fd787f9c66b6.bin	0	693884	a8cf7c5e6bac	1798038574	445486	cba2f9cd77c406b99e35a5ec678044ee	asset_browser/gacha/large_banner/bnr_gacha_large_55.png
-I	W	asset_browser/gacha/large_banner/bnr_gacha_large_56.png	W8_7dc6fd787f9c66b6.bin	693884	586052	4ca8f307be83	1798038574	536721	0cc83453263318e3dde4e5a5874bd212	asset_browser/gacha/large_banner/bnr_gacha_large_56.png
-I	W	asset_browser/gacha/rush_image/27/img_gacha_rush.png	W8_7dc6fd787f9c66b6.bin	1279936	535176	e43dba734bac	1796189190	396418	b8fce29dfde107c75d739864abee2f15	asset_browser/gacha/rush_image/27/img_gacha_rush.png
-I	W	asset_browser/gacha/rush_image/41/img_gacha_rush.png	W8_7dc6fd787f9c66b6.bin	1815112	520872	dea42faeb663	1798038582	531704	a07ae24ce9723ce33be481d04cb6c1f0	asset_browser/gacha/rush_image/41/img_gacha_rush.png
-I	W	asset_browser/mission/logo_image/txt_mission_logo_25.png	W8_7dc6fd787f9c66b6.bin	2335984	25736	7c85589bc9df	1798038576	30484	f06fbc8ab61b72ab369a627092e1e11c	asset_browser/mission/logo_image/txt_mission_logo_25.png
-I	W	asset_browser/mission/logo_image/txt_mission_logo_26.png	W8_7dc6fd787f9c66b6.bin	2361720	32316	9a208a730c13	1798038577	30667	516e50e71dbb707f04b652526570ce25	asset_browser/mission/logo_image/txt_mission_logo_26.png
-I	W	asset_browser/news/banner_home/2026/12/bnr_home_cp_1_20261226.png	W8_7dc6fd787f9c66b6.bin	2394036	44088	d7aa8e365934	1798206041	29238	4e58dad27e557f8d595d41c7f05b7ef8	asset_browser/news/banner_home/2026/12/bnr_home_cp_1_20261226.png
-I	W	asset_browser/shop/packBanner/bnr_shop_pack_24.png	W8_7dc6fd787f9c66b6.bin	2438124	133092	b07263111745	1797510162	92035	fb4279b5109287241728c5c3cf335b87	asset_browser/shop/packBanner/bnr_shop_pack_24.png
-I	W	asset_browser/shop/packBanner/bnr_shop_pack_42.png	W8_7dc6fd787f9c66b6.bin	2571216	191372	5abd3bc29e97	1796977411	108382	4ec244a006ccce45c8e086d870bfa7ad	asset_browser/shop/packBanner/bnr_shop_pack_42.png
-I	W	asset_browser/shop/storeBanner/bnr_shop_exchange_1.png	W8_7dc6fd787f9c66b6.bin	2762588	13452	ba699ad2d364	1796895396	38348	8fdfa361fe8a9c7a995e235fc93a50f8	asset_browser/shop/storeBanner/bnr_shop_exchange_1.png
+L	W7_f2604ac9f83a92c5.bin	792416	f2604ac9f83a92c5f1b645b1d33270ee
+I	W	asset_browser/gacha/rush_image/11/txt_gacha_rush.png	W7_f2604ac9f83a92c5.bin	0	38028	024d1cb29abc	1796106033	375479	acaa2348aab1c04c9b764888e74aa1b3	asset_browser/gacha/rush_image/11/txt_gacha_rush.png
+I	W	asset_browser/gacha/rush_image/34/img_gacha_rush.png	W7_f2604ac9f83a92c5.bin	38028	394272	85df073e0ffe	1798038578	363856	ad04ebd88616510a232bc9143817d1bf	asset_browser/gacha/rush_image/34/img_gacha_rush.png
+I	W	asset_browser/gacha/small_banner/bnr_gacha_small_5.png	W7_f2604ac9f83a92c5.bin	432300	51228	89878af9bd46	1796187958	40228	bb186b51d3c5111eb237679cfcb1767b	asset_browser/gacha/small_banner/bnr_gacha_small_5.png
+I	W	asset_browser/gacha/small_banner/bnr_gacha_small_59.png	W7_f2604ac9f83a92c5.bin	483528	62044	bad6b6b9ba10	1797931822	47310	beea442021afada4c3b55140e1b4bc73	asset_browser/gacha/small_banner/bnr_gacha_small_59.png
+I	W	asset_browser/gacha/ticket_banner/gacha_ticket_banner_10.png	W7_f2604ac9f83a92c5.bin	545572	12940	c4dce87d37ba	1796264172	9943	c156b21029a834737bb61e99306ca39d	asset_browser/gacha/ticket_banner/gacha_ticket_banner_10.png
+I	W	asset_browser/gacha/ticket_banner/gacha_ticket_banner_11.png	W7_f2604ac9f83a92c5.bin	558512	12976	9dab12d9f948	1796264172	10111	35bd9a31f31a000676483a3362215a40	asset_browser/gacha/ticket_banner/gacha_ticket_banner_11.png
+I	W	asset_browser/news/banner_home/2026/12/bnr_home_cp_1_20261224.png	W7_f2604ac9f83a92c5.bin	571488	65356	3aa7254fc116	1798034423	36353	9240505508aaa3469eae732e171a20e2	asset_browser/news/banner_home/2026/12/bnr_home_cp_1_20261224.png
+I	W	asset_browser/shop/packBanner/bnr_shop_pack_107.png	W7_f2604ac9f83a92c5.bin	636844	137748	60b9dc3a1fef	1798038576	105275	d4f4f1d0abee7f69e826da55b60a1ba3	asset_browser/shop/packBanner/bnr_shop_pack_107.png
+I	W	asset_browser/shop/storeBanner/bnr_shop_exchange_10.png	W7_f2604ac9f83a92c5.bin	774592	17824	2ebcf7eb8aed	1798038575	15162	caa09e81c9bbec1a64fb6c84f184d4ba	asset_browser/shop/storeBanner/bnr_shop_exchange_10.png
+L	W8_9856a38c4494f01b.bin	2814040	9856a38c4494f01bbb03d03812b57c4a
+I	W	asset_browser/gacha/large_banner/bnr_gacha_large_55.png	W8_9856a38c4494f01b.bin	0	693884	a8cf7c5e6bac	1798038574	445486	cba2f9cd77c406b99e35a5ec678044ee	asset_browser/gacha/large_banner/bnr_gacha_large_55.png
+I	W	asset_browser/gacha/large_banner/bnr_gacha_large_56.png	W8_9856a38c4494f01b.bin	693884	586052	4ca8f307be83	1798038574	536721	0cc83453263318e3dde4e5a5874bd212	asset_browser/gacha/large_banner/bnr_gacha_large_56.png
+I	W	asset_browser/gacha/rush_image/11/txt_gacha_rush_topon.png	W8_9856a38c4494f01b.bin	1279936	38000	6bef0160f44b	1796106032	85024	1828967eaa8f30450db97027ede06917	asset_browser/gacha/rush_image/11/txt_gacha_rush_topon.png
+I	W	asset_browser/gacha/rush_image/27/img_gacha_rush.png	W8_9856a38c4494f01b.bin	1317936	535176	e43dba734bac	1796189190	396418	b8fce29dfde107c75d739864abee2f15	asset_browser/gacha/rush_image/27/img_gacha_rush.png
+I	W	asset_browser/gacha/rush_image/41/img_gacha_rush.png	W8_9856a38c4494f01b.bin	1853112	520872	dea42faeb663	1798038582	531704	a07ae24ce9723ce33be481d04cb6c1f0	asset_browser/gacha/rush_image/41/img_gacha_rush.png
+I	W	asset_browser/mission/logo_image/txt_mission_logo_25.png	W8_9856a38c4494f01b.bin	2373984	25736	7c85589bc9df	1798038576	30484	f06fbc8ab61b72ab369a627092e1e11c	asset_browser/mission/logo_image/txt_mission_logo_25.png
+I	W	asset_browser/mission/logo_image/txt_mission_logo_26.png	W8_9856a38c4494f01b.bin	2399720	32316	9a208a730c13	1798038577	30667	516e50e71dbb707f04b652526570ce25	asset_browser/mission/logo_image/txt_mission_logo_26.png
+I	W	asset_browser/news/banner_home/2026/12/bnr_home_cp_1_20261226.png	W8_9856a38c4494f01b.bin	2432036	44088	d7aa8e365934	1798206041	29238	4e58dad27e557f8d595d41c7f05b7ef8	asset_browser/news/banner_home/2026/12/bnr_home_cp_1_20261226.png
+I	W	asset_browser/shop/packBanner/bnr_shop_pack_24.png	W8_9856a38c4494f01b.bin	2476124	133092	b07263111745	1797510162	92035	fb4279b5109287241728c5c3cf335b87	asset_browser/shop/packBanner/bnr_shop_pack_24.png
+I	W	asset_browser/shop/packBanner/bnr_shop_pack_42.png	W8_9856a38c4494f01b.bin	2609216	191372	5abd3bc29e97	1796977411	108382	4ec244a006ccce45c8e086d870bfa7ad	asset_browser/shop/packBanner/bnr_shop_pack_42.png
+I	W	asset_browser/shop/storeBanner/bnr_shop_exchange_1.png	W8_9856a38c4494f01b.bin	2800588	13452	ba699ad2d364	1796895396	38348	8fdfa361fe8a9c7a995e235fc93a50f8	asset_browser/shop/storeBanner/bnr_shop_exchange_1.png
 L	W9_5fe4b79112bb6f14.bin	1265108	5fe4b79112bb6f144f93c1d684d087de
 I	W	asset_browser/gacha/rush_image/21/txt_gacha_rush_topon.png	W9_5fe4b79112bb6f14.bin	0	38000	6bef0160f44b	1796189193	85024	1828967eaa8f30450db97027ede06917	asset_browser/gacha/rush_image/21/txt_gacha_rush_topon.png
 I	W	asset_browser/gacha/rush_image/37/img_gacha_rush.png	W9_5fe4b79112bb6f14.bin	38000	332096	b725b5b568d2	1798038584	387323	ab582f011ecb55cf5d22fbea6f426100	asset_browser/gacha/rush_image/37/img_gacha_rush.png
@@ -601,12 +603,13 @@ I	W	asset_browser/gacha/small_banner/bnr_gacha_small_6.png	We_44e7ede1c458b0c3.b
 I	W	asset_browser/ranking/image_ranking/ranking_banner_1.png	We_44e7ede1c458b0c3.bin	154764	41896	04405a9e288a	1797421735	134616	c51d239744998cecac7118c1311bc20c	asset_browser/ranking/image_ranking/ranking_banner_1.png
 I	W	asset_browser/ranking/image_ranking/ranking_banner_4.png	We_44e7ede1c458b0c3.bin	196660	52560	06af8289dafb	1797484708	35831	2f8c03820f1bd2ea007c5733a9f914ea	asset_browser/ranking/image_ranking/ranking_banner_4.png
 I	W	asset_browser/shop/storeBanner/bnr_shop_exchange_6.png	We_44e7ede1c458b0c3.bin	249220	17772	1fc30c096e33	1796895398	46623	329bc8d0b0f785b1015c5ff9bda0254a	asset_browser/shop/storeBanner/bnr_shop_exchange_6.png
-L	Wf_09e4159f87442bf2.bin	683464	09e4159f87442bf2a0528543badaea67
-I	W	asset_browser/gacha/large_banner/bnr_gacha_large_2.png	Wf_09e4159f87442bf2.bin	0	314896	7cbf9f4e3036	1796040751	419784	0d5f926d1f55dce5edafd4dbc4f59e00	asset_browser/gacha/large_banner/bnr_gacha_large_2.png
-I	W	asset_browser/gacha/rush_image/1/txt_gacha_rush_result.png	Wf_09e4159f87442bf2.bin	314896	38000	6bef0160f44b	1796105753	85024	1828967eaa8f30450db97027ede06917	asset_browser/gacha/rush_image/1/txt_gacha_rush_result.png
-I	W	asset_browser/gacha/rush_image/1/txt_gacha_rush_topon.png	Wf_09e4159f87442bf2.bin	352896	38000	6bef0160f44b	1796105752	85024	1828967eaa8f30450db97027ede06917	asset_browser/gacha/rush_image/1/txt_gacha_rush_topon.png
-I	W	asset_browser/gacha/rush_image/44/txt_gacha_rush_topon.png	Wf_09e4159f87442bf2.bin	390896	43388	9394885a29d4	1798038580	82377	14ee9a244a0507270ea13a2b9890fd8d	asset_browser/gacha/rush_image/44/txt_gacha_rush_topon.png
-I	W	asset_browser/gacha/small_banner/bnr_gacha_small_56.png	Wf_09e4159f87442bf2.bin	434284	62632	3c9a6326c9dc	1798038576	47888	23bec0b11921988898b7d57add14df73	asset_browser/gacha/small_banner/bnr_gacha_small_56.png
-I	W	asset_browser/news/banner_home/2026/12/bnr_home_cp_4_20261221.png	Wf_09e4159f87442bf2.bin	496916	50428	73ecd9b24eef	1797818544	36710	a7e69f160ce5ef31540d70111767a62c	asset_browser/news/banner_home/2026/12/bnr_home_cp_4_20261221.png
-I	W	asset_browser/shop/packBanner/bnr_shop_pack_93.png	Wf_09e4159f87442bf2.bin	547344	120784	cceb00fa43a8	1796960514	117003	2da2ee646e2ff4f05ffabd1594047431	asset_browser/shop/packBanner/bnr_shop_pack_93.png
-I	W	asset_browser/shop/storeBanner/bnr_shop_exchange_7.png	Wf_09e4159f87442bf2.bin	668128	15336	e5a5c80c535f	1796873956	12290	58d36425d932de0f6030391aca410943	asset_browser/shop/storeBanner/bnr_shop_exchange_7.png
+L	Wf_beb2fb24ff9473c6.bin	1013008	beb2fb24ff9473c6fdb3d280d4da8ee0
+I	W	asset_browser/gacha/large_banner/bnr_gacha_large_2.png	Wf_beb2fb24ff9473c6.bin	0	314896	7cbf9f4e3036	1796040751	419784	0d5f926d1f55dce5edafd4dbc4f59e00	asset_browser/gacha/large_banner/bnr_gacha_large_2.png
+I	W	asset_browser/gacha/rush_image/1/txt_gacha_rush_result.png	Wf_beb2fb24ff9473c6.bin	314896	38000	6bef0160f44b	1796105753	85024	1828967eaa8f30450db97027ede06917	asset_browser/gacha/rush_image/1/txt_gacha_rush_result.png
+I	W	asset_browser/gacha/rush_image/1/txt_gacha_rush_topon.png	Wf_beb2fb24ff9473c6.bin	352896	38000	6bef0160f44b	1796105752	85024	1828967eaa8f30450db97027ede06917	asset_browser/gacha/rush_image/1/txt_gacha_rush_topon.png
+I	W	asset_browser/gacha/rush_image/11/img_gacha_rush.png	Wf_beb2fb24ff9473c6.bin	390896	329544	4df29f40cfe0	1796110837	389456	b98ba8458cfd5ebe776b808ac7989225	asset_browser/gacha/rush_image/11/img_gacha_rush.png
+I	W	asset_browser/gacha/rush_image/44/txt_gacha_rush_topon.png	Wf_beb2fb24ff9473c6.bin	720440	43388	9394885a29d4	1798038580	82377	14ee9a244a0507270ea13a2b9890fd8d	asset_browser/gacha/rush_image/44/txt_gacha_rush_topon.png
+I	W	asset_browser/gacha/small_banner/bnr_gacha_small_56.png	Wf_beb2fb24ff9473c6.bin	763828	62632	3c9a6326c9dc	1798038576	47888	23bec0b11921988898b7d57add14df73	asset_browser/gacha/small_banner/bnr_gacha_small_56.png
+I	W	asset_browser/news/banner_home/2026/12/bnr_home_cp_4_20261221.png	Wf_beb2fb24ff9473c6.bin	826460	50428	73ecd9b24eef	1797818544	36710	a7e69f160ce5ef31540d70111767a62c	asset_browser/news/banner_home/2026/12/bnr_home_cp_4_20261221.png
+I	W	asset_browser/shop/packBanner/bnr_shop_pack_93.png	Wf_beb2fb24ff9473c6.bin	876888	120784	cceb00fa43a8	1796960514	117003	2da2ee646e2ff4f05ffabd1594047431	asset_browser/shop/packBanner/bnr_shop_pack_93.png
+I	W	asset_browser/shop/storeBanner/bnr_shop_exchange_7.png	Wf_beb2fb24ff9473c6.bin	997672	15336	e5a5c80c535f	1796873956	12290	58d36425d932de0f6030391aca410943	asset_browser/shop/storeBanner/bnr_shop_exchange_7.png
