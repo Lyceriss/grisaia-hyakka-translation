@@ -15,8 +15,8 @@ public final class Motor {
     static final class Hecho { String id; long tam, mt; }
     static final String CAT = "aa_encrypted_catalog_cache/catalog_pjgs", TABLAS = "0f9631400e81bc8c", RED = "{UnityEngine.Application.persistentDataPath}/aal/";
 
-    final File tr, ju, apk, est; final PrintStream di; final Map<String, Hecho> hechos = new TreeMap<>(); final List<Pieza> piezas = new ArrayList<>(); Claves cl; byte[] remoto; Pieza dic; int caducadas;
-    Motor(File tr, File ju, File apk, PrintStream di) { this.tr = tr; this.ju = ju; this.apk = apk; this.di = di; est = new File(tr, "estado.tsv"); }
+    final File tr, ju, apk, me, est; final PrintStream di; final Map<String, Hecho> hechos = new TreeMap<>(); final List<Pieza> piezas = new ArrayList<>(); Claves cl; byte[] remoto; Pieza dic; int caducadas;
+    Motor(File tr, File ju, File apk, PrintStream di) { this.tr = tr; this.ju = ju; this.apk = apk; this.di = di; me = new File(ju, "aal/traduccion"); est = new File(me, "estado.tsv"); }      // memoria junto al juego: Android borra la carpeta de la app al desinstalarla y sin ella no se podria volver al japones
 
     public static void main(String[] v) throws Exception {
         PrintStream o = new PrintStream(new FileOutputStream(FileDescriptor.out), true, "UTF-8"); int r = 0;
@@ -29,7 +29,7 @@ public final class Motor {
 
     // ---------- estado de lo ya puesto
     void leeEstado() throws IOException { if (est.exists()) for (String l : new String(Nucleo.lee(est), StandardCharsets.UTF_8).split("\n")) { String[] f = l.split("\t"); if (f.length == 4) { Hecho h = new Hecho(); h.id = f[1]; h.tam = Long.parseLong(f[2]); h.mt = Long.parseLong(f[3]); hechos.put(f[0], h); } } }
-    synchronized void guarda() throws IOException { StringBuilder s = new StringBuilder(); for (Map.Entry<String, Hecho> e : hechos.entrySet()) s.append(e.getKey()).append('\t').append(e.getValue().id).append('\t').append(e.getValue().tam).append('\t').append(e.getValue().mt).append('\n'); File n = new File(tr, "estado.n"); Nucleo.escribe(n, s.toString().getBytes(StandardCharsets.UTF_8)); if (!n.renameTo(est)) { Nucleo.escribe(est, Nucleo.lee(n)); n.delete(); } }
+    synchronized void guarda() throws IOException { StringBuilder s = new StringBuilder(); for (Map.Entry<String, Hecho> e : hechos.entrySet()) s.append(e.getKey()).append('\t').append(e.getValue().id).append('\t').append(e.getValue().tam).append('\t').append(e.getValue().mt).append('\n'); me.mkdirs(); File n = new File(me, "estado.n"); Nucleo.escribe(n, s.toString().getBytes(StandardCharsets.UTF_8)); if (!n.renameTo(est)) { Nucleo.escribe(est, Nucleo.lee(n)); n.delete(); } }
     synchronized void apunta(String k, String id, File f) { Hecho h = new Hecho(); h.id = id; h.tam = f.length(); h.mt = f.lastModified() / 1000; hechos.put(k, h); }
     boolean igual(String k, String id, File f) { Hecho h = hechos.get(k); return h != null && (id == null || h.id.equals(id)) && f.isFile() && f.length() == h.tam && f.lastModified() / 1000 == h.mt; }
 
@@ -121,7 +121,7 @@ public final class Motor {
 
     int tablasEs() throws Exception {
         List<File> L = new ArrayList<>(); for (File f : tablas()) if (!igual("T:" + f.getName(), dic.id, f)) L.add(f); if (L.isEmpty()) return 0;
-        Tablas t = new Tablas(diferencia(dic)); File cp = new File(tr, "copias"); cp.mkdirs(); int n = 0;
+        Tablas t = new Tablas(diferencia(dic)); File cp = new File(me, "copias"); cp.mkdirs(); int n = 0;
         for (File f : L) try {
             File ja = new File(cp, f.getName() + ".ja"), es = new File(cp, f.getName() + ".es"); byte[] j;
             try { j = cl.tabla(Nucleo.lee(f), false); if (ja.exists() && es.exists()) j = Tablas.original(j, Nucleo.lee(ja), Nucleo.lee(es)); } catch (java.security.GeneralSecurityException e) { if (!ja.exists()) throw e; j = Nucleo.lee(ja); }      // archivo a medias: vale la copia
@@ -150,13 +150,14 @@ public final class Motor {
 
     // ---------- volver al japones
     void restaura() throws Exception {
-        leeEstado(); borra(new File(ju, "com.unity.addressables")); int n = 0; for (String k : new ArrayList<>(hechos.keySet())) if (k.charAt(0) != 'T') { quita(k); n++; } borra(new File(ju, "aal"));
-        File cp = new File(tr, "copias"); File[] q = cp.listFiles((d, x) -> x.endsWith(".ja")); int t = 0, mal = 0;
+        leeEstado(); borra(new File(ju, "com.unity.addressables")); int n = 0; for (String k : new ArrayList<>(hechos.keySet())) if (k.charAt(0) != 'T') { quita(k); n++; }
+        File cp = new File(me, "copias"); File[] q = cp.listFiles((d, x) -> x.endsWith(".ja")); int t = 0, mal = 0;
         if (q != null && q.length > 0) {
             File[] pk = new File(ju, "aa_encrypted_cache").listFiles(); byte[] mu = new byte[16]; if (pk == null || pk.length == 0) throw new IOException("SINDATOS"); for (File f : pk) if (f.length() > 64) { try (DataInputStream i = new DataInputStream(new FileInputStream(f))) { i.readFully(mu); } break; }
             cl = Claves.busca(apk, mu, Claves.muestras(new File(ju, TABLAS)));
             for (File c : q) { String b = c.getName().substring(0, c.getName().length() - 3); File f = new File(ju, TABLAS + "/" + b), es = new File(cp, b + ".es"); try { if (f.exists()) Nucleo.escribe(f, cl.tabla(Tablas.original(cl.tabla(Nucleo.lee(f), false), Nucleo.lee(c), Nucleo.lee(es)), true)); c.delete(); es.delete(); t++; } catch (Exception e) { mal++; di.println("FALLO T:" + b + " " + e); } }
         }
-        hechos.clear(); guarda(); di.println("RESUMEN quitadas=" + n + " tablas=" + t + " fallos=" + mal);
+        if (mal == 0) borra(new File(ju, "aal")); else guarda();      // si algo falla, las copias se quedan para reintentarlo
+        di.println("RESUMEN quitadas=" + n + " tablas=" + t + " fallos=" + mal);
     }
 }

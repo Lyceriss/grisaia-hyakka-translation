@@ -9,7 +9,7 @@
     <string name="detalles">Detalles</string>
     <string name="copiado">Detalles copiados</string>
     <string name="paso_dev">Paso 1 de 2. Activa las opciones de desarrollador: en la pantalla que se abre, toca 7 veces «Número de compilación» (en Xiaomi, «Versión del SO»). En Samsung está dentro de «Información de software». Después vuelve a esta app para seguir.</string>
-    <string name="paso_wifi">Paso 2 de 2. Con la wifi conectada, activa «Depuración inalámbrica», toca su nombre para entrar y elige emparejar o vincular con código. Escribe las 6 cifras en la notificación de esta app, sin cerrar la ventana del código.</string>
+    <string name="paso_wifi">Paso 2 de 2. Con la wifi conectada, activa «Depuración inalámbrica», toca su nombre para entrar y elige emparejar o vincular con código (no con QR). Escribe las 6 cifras en la notificación de esta app, sin cerrar la ventana del código.</string>
     <string name="abrir_ajustes">Abrir Ajustes</string>
     <string name="cancelar">Cancelar</string>
     <string name="n_espera">En Depuración inalámbrica, elige emparejar con código</string>

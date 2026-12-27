@@ -10,7 +10,7 @@
     <string name="detalles">Details</string>
     <string name="copiado">Details copied</string>
     <string name="paso_dev">Step 1 of 2. Enable the developer options: in the screen that opens, tap «Build number» 7 times (on Xiaomi, «OS version»; on Samsung, inside «Software information»). Then come back to this app to continue.</string>
-    <string name="paso_wifi">Step 2 of 2. Connected to Wi-Fi, turn on «Wireless debugging», tap its name to open it and choose to pair with a code. Type the 6 digits in this app\'s notification, without closing the code window.</string>
+    <string name="paso_wifi">Step 2 of 2. Connected to Wi-Fi, turn on «Wireless debugging», tap its name to open it and choose to pair with a code (not the QR one). Type the 6 digits in this app\'s notification, without closing the code window.</string>
     <string name="abrir_ajustes">Open Settings</string>
     <string name="cancelar">Cancel</string>
     <string name="n_espera">In Wireless debugging, choose to pair with a code</string>
