@@ -1,4 +1,4 @@
 <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-    <background android:drawable="@color/icono_fondo"/>
-    <foreground android:drawable="@drawable/icono"/>
+    <background android:drawable="@android:color/black"/>
+    <foreground android:drawable="@mipmap/icono_dibujo"/>
 </adaptive-icon>

@@ -1,5 +1,4 @@
 <resources>
-    <string name="app">Grisaia: traducción</string>
     <string name="intro">Traducción no oficial de Grisaia: Shuuketsu no Hyakka. Necesitas el juego original instalado y haberlo abierto al menos una vez, hasta que termine de descargar sus datos.</string>
     <string name="riesgo">Cambia los archivos que el juego tiene descargados, y eso puede ir contra sus normas, que prevén sanciones de hasta la expulsión de la cuenta. Úsala bajo tu responsabilidad.</string>
     <string name="idioma">Idioma del juego</string>
