@@ -1,0 +1,14 @@
+// libadb-android (GPL-3.0-or-later OR Apache-2.0), commit 5c2acd4a0b9f6dbca6d10160334ddab8ea2cbd8b, con una correccion en AdbConnection.open
+plugins { id 'com.android.library' }
+android {
+    compileSdk 35
+    buildToolsVersion '35.0.0'
+    namespace "io.github.muntashirakon.adb"
+    defaultConfig { minSdk 30 }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+}
+dependencies {
+    implementation "androidx.annotation:annotation:1.9.1"
+    implementation 'org.bouncycastle:bcprov-jdk15to18:1.87'
+    implementation 'com.github.MuntashirAkon.spake2-java:spake2-java:3.0.0'
+}

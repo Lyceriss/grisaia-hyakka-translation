@@ -1,0 +1,19 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"/>
+    <!-- se la concede la propia app por depuracion inalambrica: sirve para encenderla sola las siguientes veces -->
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" tools:ignore="ProtectedPermissions"/>
+    <queries><package android:name="jp.clyre.pjgs"/></queries>
+    <application android:label="@string/app" android:icon="@mipmap/icono" android:allowBackup="false" android:largeHeap="true" android:usesCleartextTraffic="${texto_claro}" android:theme="@android:style/Theme.Material.Light">
+        <activity android:name=".Principal" android:exported="true" android:launchMode="singleTask">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity>
+        <service android:name=".Empareja" android:exported="false" android:foregroundServiceType="connectedDevice"/>
+        <service android:name=".Trabajo" android:exported="false" android:foregroundServiceType="connectedDevice"/>
+    </application>
+</manifest>
